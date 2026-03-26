@@ -1,0 +1,257 @@
+{
+  "359": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "Main Building",
+    "floor": "First Floor",
+    "type": "Course/Seminar Room",
+    "directions": "Main Entrance",
+    "image_path": "assets/images/Corp_Principal.png"
+  },
+  "41": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "Main Building",
+    "floor": "First Floor",
+    "type": "Course/Seminar Room",
+    "directions": "Main Entrance",
+    "image_path": "assets/images/Corp_Principal.png"
+  },
+  "367": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "Main Building",
+    "floor": "First Floor",
+    "type": "Course/Seminar Room",
+    "directions": "Main Entrance",
+    "image_path": "assets/images/Corp_Principal.png"
+  },
+  "368": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "Main Building",
+    "floor": "First Floor",
+    "type": "Course/Seminar Room",
+    "directions": "Main Entrance",
+    "image_path": "assets/images/Corp_Principal.png"
+  },
+  "320": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "Main Building",
+    "floor": "Ground Floor",
+    "type": "Laboratory/Project Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "321": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "Main Building",
+    "floor": "Ground Floor",
+    "type": "Laboratory/Project Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "328": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "Main Building",
+    "floor": "Ground Floor",
+    "type": "Laboratory/Project Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "329": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "Main Building",
+    "floor": "Ground Floor",
+    "type": "Laboratory/Project Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "D11": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "D Block",
+    "floor": "First Floor",
+    "type": "Course/Seminar Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "D12": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "D Block",
+    "floor": "First Floor",
+    "type": "Course/Seminar Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "D22": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "D Block",
+    "floor": "Second Floor",
+    "type": "Course/Seminar Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "P01": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "Back Building",
+    "floor": "Ground Floor",
+    "type": "Course/Seminar Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "P03": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "Back Building",
+    "floor": "Ground Floor",
+    "type": "Course/Seminar Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "E04": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "Back Building",
+    "floor": "Ground Floor",
+    "type": "Laboratory Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "S01": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "S Block",
+    "floor": "Ground Floor",
+    "type": "Course/Seminar Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "S22": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "S Block",
+    "floor": "First Floor",
+    "type": "Laboratory Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "H01": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "H Block",
+    "floor": "Ground Floor",
+    "type": "Measurements Lab",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "H22": {
+    "building_id": "baritiu_26-28_main",
+    "building_part": "H Block",
+    "floor": "First Floor",
+    "type": "Course/Seminar Room",
+    "directions": "Entrance through the courtyard",
+    "image_path": "assets/images/Intrare_Curte.png"
+  },
+  "211": {
+    "building_id": "baritiu_25_constructions",
+    "floor": "Second Floor",
+    "type": "Foreign Languages",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Constructii.png"
+  },
+  "216": {
+    "building_id": "baritiu_25_constructions",
+    "floor": "Second Floor",
+    "type": "Foreign Languages",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Constructii.png"
+  },
+  "205": {
+    "building_id": "daicoviciu_15",
+    "type": "Seminar Room",
+    "floor": "First Floor",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Daicoviciu.png"
+  },
+  "424": {
+    "building_id": "daicoviciu_15",
+    "type": "Laboratory Room",
+    "floor": "Fourth Floor",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Daicoviciu.png"
+  },
+  "30X": {
+    "building_id": "observator_2",
+    "floor": "Third Floor",
+    "type": "Laboratory Room",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Observator.png",
+    "pattern": true
+  },
+  "40X": {
+    "building_id": "observator_2",
+    "floor": "Fourth Floor",
+    "type": "Laboratory Room",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Observator.png",
+    "pattern": true
+  },
+  "41X": {
+    "building_id": "observator_2",
+    "floor": "Fourth Floor",
+    "type": "Laboratory Room",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Observator.png",
+    "pattern": true
+  },
+  "50X": {
+    "building_id": "observator_2",
+    "floor": "Fifth Floor",
+    "type": "Laboratory Room",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Observator.png",
+    "pattern": true
+  },
+  "51X": {
+    "building_id": "observator_2",
+    "floor": "Fifth Floor",
+    "type": "Laboratory Room",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Observator.png",
+    "pattern": true
+  },
+  "20X": {
+    "building_id": "dorobantilor_71-73",
+    "floor": "Second Floor",
+    "type": "Laboratory Room",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Dorobantilor.png",
+    "pattern": true
+  },
+  "21X": {
+    "building_id": "dorobantilor_71-73",
+    "floor": "Second Floor",
+    "type": "Laboratory Room",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Dorobantilor.png",
+    "pattern": true
+  },
+  "D02": {
+    "building_id": "dorobantilor_71-73",
+    "floor": "Ground Floor",
+    "type": "Course Room",
+    "directions": "Main Entrance",
+    "building_part": "Main Building",
+    "image_path": "assets/images/Dorobantilor.png"
+  },
+  "Sport": {
+    "building_id": "splaiul_independentei_8",
+    "type": "Sports Hall",
+    "floor": "Ground Floor",
+    "directions": "Back of the Building",
+    "building_part": "Complex de Natatie",
+    "image_path": "assets/images/Natatie.png"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "baritiu_26-28_main",
+    "name": "Main Building",
+    "address": "Str. George Barițiu nr. 26-28",
+    "directions": "Main entrance from the street.",
+    "notes": "Main Building, Corp D, Back Building, Corp S, Corp H – all entered via the courtyard for some sections."
+  },
+  {
+    "id": "baritiu_25_constructions",
+    "name": "Faculty of Constructions",
+    "address": "Str. George Barițiu nr. 25",
+    "directions": "Second floor (Etaj II) for foreign languages.",
+    "notes": ""
+  },
+  {
+    "id": "daicoviciu_15",
+    "name": "UTCN Central Building",
+    "address": "Str. Constantin Daicoviciu nr. 15",
+    "directions": "",
+    "notes": ""
+  },
+  {
+    "id": "observator_2",
+    "name": "Observator Building",
+    "address": "Str. Observator nr. 2",
+    "directions": "Third, Fourth, and Fifth floors (Etaj III, IV, V).",
+    "notes": "Laboratories (30X, 40X, 41X, 50X, 51X)"
+  },
+  {
+    "id": "dorobantilor_71-73",
+    "name": "Dorobanților Building",
+    "address": "Str. Dorobanților nr. 71-73",
+    "directions": "Second floor and Ground floor (Etaj II și Parter).",
+    "notes": ""
+  },
+  {
+    "id": "splaiul_independentei_8",
+    "name": "POLITEHNICA Swimming Complex",
+    "address": "Str. Splaiul Independenței nr. 8",
+    "directions": "",
+    "notes": "Sports Hall"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "tag": "greeting",
+    "patterns": [
+      "hello",
+      "hi",
+      "hey",
+      "what's up",
+      "can you help me",
+      "I have a question",
+      "good day"
+    ],
+    "responses": [
+      "Hello! I am UniNav-UTCN. I can assist you with locations for classrooms and buildings on campus."
+    ]
+  },
+  {
+    "tag": "find_classroom",
+    "patterns": [
+      "where is room",                 
+      "location of a room",            
+      "how to get to a room",
+      "directions to a classroom",
+      "find a room number",
+      "search for a classroom",
+      "where can I find the room",
+      "need to locate a class",
+      "tell me the location of a room"
+    ],
+    "responses": [
+      "Room {room} is located in the {building_name} Building ({address}), on the {floor}. Directions: {directions}. It is a {type}."
+    ]
+  },
+  {
+    "tag": "find_building",
+    "patterns": [
+      "where is the building",                 
+      "location of a building",
+      "directions to a building",
+      "address of the building",
+      "how do I get to a specific building",
+      "where is that place",
+      "tell me about a university building",
+      "find the building location"
+    ],
+    "responses": [
+      "The {building_name} building is located at {address}. Directions: {directions}."
+    ]
+  },
+  {
+    "tag": "thanks",
+    "patterns": [
+      "thank you",
+      "thanks",
+      "cheers",
+      "great",
+      "much appreciated"
+    ],
+    "responses": [
+      "You're welcome! I'm here to help.",
+      "Anytime! Have a great day."
+    ]
+  },
+  {
+    "tag": "fallback",
+    "patterns": [],
+    "responses": [
+      "Sorry, I don't understand. Can you rephrase that? Please ask about specific classrooms.",
+      "Sorry, I don't know the answer to that. I can only help you locate classrooms."
+    ]
+  }
+]

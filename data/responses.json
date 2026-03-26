@@ -1,0 +1,17 @@
+{
+  "greeting": [
+    "Hello! How can I assist you today?",
+    "Hi there! At your disposal.",
+    "What are you looking for on campus?"
+  ],
+  "thanks": [
+    "You welcome!",
+    "Anytime! :)",
+    "No problem! Tell me if you need anything else. :)"
+  ],
+  "fallback": [
+    "I don't know the answer to that. Try asking about a specific room.",
+    "I can't understand the request. Please use room numbers.",
+    "Could you repeat your question?"
+  ]
+}
